@@ -1,0 +1,14 @@
+type: remote_edu
+custom_name: "Buy, fill, take!"
+files:
+  - name: main.go
+    visible: true
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/194/stages/968/implement#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Mon, 20 Apr 2026 13:08:45 UTC"
+record: -1
